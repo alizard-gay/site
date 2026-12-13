@@ -34,6 +34,11 @@
             "href" : "https://lixquid.com/",
             "src" : "https://lixquid.com/88x31.gif",
             "alt" : "Lixquid Badge" 
+        },
+        {
+            "href" : "https://www.pointeroffset.dev/",
+            "src" : "https://www.pointeroffset.dev/static/Quartz_Tower_88x31.gif",
+            "alt" : "The Quartz Tower" 
         }
     ],
     "explore" : [
